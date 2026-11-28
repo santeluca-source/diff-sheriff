@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "diff-sheriff"
+version = "0.1.0"
+description = "A local, zero-runtime-dependency risk summary for your Git diff."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+authors = [{ name = "Diff Sheriff contributors" }]
+keywords = ["git", "code-review", "cli", "developer-tools", "diff"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.scripts]
+diff-sheriff = "diff_sheriff.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/diff_sheriff"]

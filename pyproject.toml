@@ -7,7 +7,7 @@ name = "diff-sheriff"
 version = "0.1.0"
 description = "A local, zero-runtime-dependency risk summary for your Git diff."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { file = "LICENSE" }
 authors = [{ name = "Diff Sheriff contributors" }]
 keywords = ["git", "code-review", "cli", "developer-tools", "diff"]

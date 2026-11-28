@@ -22,7 +22,7 @@ Risk is a review hint based on transparent heuristics, not a quality or security
 
 ## Install
 
-Requires Python 3.9+ and Git. Install from a checkout with [pipx](https://pipx.pypa.io/):
+Requires Python 3.10+ and Git. Install from a checkout with [pipx](https://pipx.pypa.io/):
 
 ```bash
 git clone https://github.com/santeluca-source/diff-sheriff.git

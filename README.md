@@ -1,6 +1,8 @@
 # Diff Sheriff 🛡️
 
 [![CI](https://github.com/santeluca-source/diff-sheriff/actions/workflows/ci.yml/badge.svg)](https://github.com/santeluca-source/diff-sheriff/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/diff-sheriff.svg)](https://pypi.org/project/diff-sheriff/)
+[![Python](https://img.shields.io/pypi/pyversions/diff-sheriff.svg)](https://pypi.org/project/diff-sheriff/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/santeluca-source/diff-sheriff/blob/main/LICENSE)
 
 **Know where to look before you review the diff.**
@@ -26,18 +28,22 @@ Risk is a review hint based on transparent heuristics, not a quality or security
 
 ## Install
 
-Requires Python 3.10+ and Git. Install from a checkout with [pipx](https://pipx.pypa.io/):
+Requires Python 3.10+ and Git. Install from PyPI with [pipx](https://pipx.pypa.io/):
 
 ```bash
-git clone https://github.com/santeluca-source/diff-sheriff.git
-cd diff-sheriff
-pipx install .
+pipx install diff-sheriff
 ```
 
-Or run without installing:
+Or with pip:
 
 ```bash
-python -m pip install .
+python -m pip install diff-sheriff
+```
+
+Or try it once without installing, with [uv](https://docs.astral.sh/uv/):
+
+```bash
+uvx diff-sheriff
 ```
 
 ## Use

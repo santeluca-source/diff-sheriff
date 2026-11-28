@@ -1,5 +1,8 @@
 # Diff Sheriff 🛡️
 
+[![CI](https://github.com/santeluca-source/diff-sheriff/actions/workflows/ci.yml/badge.svg)](https://github.com/santeluca-source/diff-sheriff/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 **Know where to look before you review the diff.**
 
 Diff Sheriff is a tiny local CLI that summarizes your Git changes, points reviewers at files that deserve a closer look, and explains every risk hint. Your code stays on your machine. No API key, account, or runtime dependency.
